@@ -1,0 +1,7 @@
+name = "presentation_demo"
+version = "0.1.0"
+defaultTargets = ["presentation_demo"]
+
+[[lean_exe]]
+name = "presentation_demo"
+root = "Coin_change"

@@ -1,0 +1,30 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["056d86b02e8ebf4f.olean"],
+  "i": "eb3aa0bdc9e712e2.ilean",
+  "c": "667ff1540a6fe071.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/exp/projects/csds345/presentation_demo/.lake/build/lib/lean /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/bin/lean /exp/projects/csds345/presentation_demo/Coin_change.lean -o /exp/projects/csds345/presentation_demo/.lake/build/lib/lean/Coin_change.olean -i /exp/projects/csds345/presentation_demo/.lake/build/lib/lean/Coin_change.ilean -c /exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c --setup /exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.setup.json --json",
+   "level": "trace"},
+  {"message": "Coin_change.lean:43:0: some [15, 15, 15, 15, 15, 15, 10]",
+   "level": "info"}],
+ "inputs":
+ [["Coin_change:deps",
+   [["deps",
+     [["presentation_demo/presentation_demo:extraDep",
+       [["@presentation_demo:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.25.0, commit 259135d0896efb39af2233e8c8ec8e0f46ad67d7",
+   "56bb4bc53ee6c3a2"],
+  ["/exp/projects/csds345/presentation_demo/Coin_change.lean",
+   "341851e8a0ba3382"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "2c93e13c4fd4618e"}

@@ -1,0 +1,17 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "1aa34b4a1fc4d636",
+ "log":
+ [{"message":
+   ".> /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/bin/clang -o /exp/projects/csds345/presentation_demo/.lake/build/bin/presentation_demo /exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c.o.export -L /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/lib/lean --sysroot /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1 -L /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/lib -L /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/lib/glibc -lc -lc_nonshared -Wl,--as-needed -l:ld.so -Wl,--no-as-needed -lpthread_nonshared -Wl,--as-needed -Wl,-Bstatic -lgmp -lunwind -luv -Wl,-Bdynamic -Wl,--no-as-needed -fuse-ld=lld -Wl,--start-group -lleancpp -lLean -Wl,--end-group -lStd -Wl,--start-group -lInit -lleanrt -Wl,--end-group -Wl,-Bstatic -lc++ -lc++abi -Wl,-Bdynamic -lLake -Wl,--as-needed -lgmp -luv -lpthread -ldl -lrt -Wl,--no-as-needed -lm -ldl -pthread",
+   "level": "trace"}],
+ "inputs":
+ [["linkObjs",
+   [["/exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c.o.export",
+     "9270670d5bda881c"]]],
+  ["linkLibs", "00000000000006bb"],
+  ["Lean 4.25.0, commit 259135d0896efb39af2233e8c8ec8e0f46ad67d7",
+   "56bb4bc53ee6c3a2"],
+  ["traceArgs: #[]", "00000000000006bb"],
+  ["x86_64-unknown-linux-gnu", "53a0e8937c307c28"]],
+ "depHash": "48e360a3f6e94435"}

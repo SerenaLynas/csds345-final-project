@@ -1,0 +1,9 @@
+time ./.lake/build/bin/presentation_demo
+real    0m0.147s
+user    0m0.142s
+sys     0m0.005s
+
+time java -Xss4m CoinChange
+real    0m0.149s
+user    0m0.210s
+sys     0m0.100s

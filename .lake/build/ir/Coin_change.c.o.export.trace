@@ -1,0 +1,18 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "9270670d5bda881c.o",
+ "log":
+ [{"message":
+   ".> /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/bin/clang -c -o /exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c.o.export /exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c -I /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/include -fstack-clash-protection -fwrapv -fPIC -fvisibility=hidden -Wno-unused-command-line-argument --sysroot /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1 -nostdinc -isystem /home/serena/.elan/toolchains/leanprover--lean4---v4.25.1/include/clang -O3 -DNDEBUG -DLEAN_EXPORTING",
+   "level": "trace"}],
+ "inputs":
+ [["Coin_change:c",
+   [["/exp/projects/csds345/presentation_demo/.lake/build/ir/Coin_change.c",
+     "667ff1540a6fe071"],
+    ["Lean 4.25.0, commit 259135d0896efb39af2233e8c8ec8e0f46ad67d7",
+     "56bb4bc53ee6c3a2"]]],
+  ["Lean 4.25.0, commit 259135d0896efb39af2233e8c8ec8e0f46ad67d7",
+   "56bb4bc53ee6c3a2"],
+  ["traceArgs: #[-O3, -DNDEBUG, -DLEAN_EXPORTING]", "c1efb66122fb2b9a"],
+  ["x86_64-unknown-linux-gnu", "53a0e8937c307c28"]],
+ "depHash": "568c3412180987b3"}
