@@ -4,7 +4,7 @@ import java.util.List;
 
 class CoinChange {
     public static void main(String[] args) {
-        System.err.println(coinChange(new int[]{ 1, 2, 3, 5, 10, 15 }, 12345));
+        System.err.println(coinChange(new int[]{ 1, 2, 3, 10, 15 }, 12345));
     }
 
     public static List<Integer> coinChange(int[] coins, int amount) {
